@@ -1,9 +1,7 @@
-# INTRODUCTION
+# School Attendance Management System
 
-## 1. Problem Domain and Problem Identification
+### Content
 
-* Designed to address the challenges schools face in managing student attendance records. 
+1. Application Content
+1. Solution Architecture
 
-* The existing manual methods of recording and monitoring attendance often result in errors, time-consuming processes, and a lack of real-time updates.
-*  
-* This application aims to automate attendance management, providing administrators, class teachers, parents, and guardians with a streamlined and accurate system.
