@@ -5,12 +5,12 @@
 
 ## Data Flow
 
-![Data Flow](https://ibb.co/2Smdvrq)
-
-## Storage of Data
-
-![Storage of Data](https://ibb.co/2Smdvrq)
+<a href='https://postimg.cc/v1ZM4dbs' target='_blank'><img src='https://i.postimg.cc/k5x5hnHB/Whats-App-Image-2023-05-26-at-09-02-05.jpg' border='0' alt='Whats-App-Image-2023-05-26-at-09-02-05'/></a>
 
 ## Control Flow
 
-![Control Flow](https://ibb.co/2Smdvrq)
+<a href='https://postimg.cc/7J57nc4G' target='_blank'><img src='https://i.postimg.cc/8cHHNQnH/Control-Flow-drawio-4.jpg' border='0' alt='Control-Flow-drawio-4'/></a>
+
+## Project Timeline
+
+<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/wvkfTm1L/image.png' border='0' alt='image'/></a>
