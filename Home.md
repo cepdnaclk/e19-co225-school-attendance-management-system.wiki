@@ -1,3 +1,9 @@
 # INTRODUCTION
 
-The student attendance management system is a comprehensive solution that enables schools to efficiently track and manage student attendance. It provides a centralized platform for administrators, class teachers, parents, guardians, and authorized parties to manage attendance records. The system allows administrators to create classes, assign class teachers, and store student details. Class teachers can mark attendance, and parents receive notifications and emails regarding their students' attendance status. The system also offers features such as absence note submission and attendance statistics analysis. By automating attendance processes and improving communication, the system enhances overall efficiency and effectiveness in managing student attendance.
+## 1. Problem Domain and Problem Identification
+
+* Designed to address the challenges schools face in managing student attendance records. 
+
+* The existing manual methods of recording and monitoring attendance often result in errors, time-consuming processes, and a lack of real-time updates.
+*  
+* This application aims to automate attendance management, providing administrators, class teachers, parents, and guardians with a streamlined and accurate system.
