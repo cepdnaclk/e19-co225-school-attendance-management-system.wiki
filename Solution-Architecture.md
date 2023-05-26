@@ -9,6 +9,8 @@
 
 ## Storage of Data
 
+![Storage of Data](https://ibb.co/2Smdvrq)
+
 ## Control Flow
 
-
+![Control Flow](https://ibb.co/2Smdvrq)
