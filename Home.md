@@ -6,7 +6,9 @@ The school attendance system is a web-based application that helps schools manag
 
 1. [Application Content](https://github.com/cepdnaclk/e19-co225-school-attendance-management-system/wiki/Application-Content)
 1. [Solution Architecture](https://github.com/cepdnaclk/e19-co225-school-attendance-management-system/wiki/Solution-Architecture)
-1. [Technology Stack](https://github.com/cepdnaclk/e19-co225-school-attendance-management-system/wiki/Technology-Stack)
+1. [Technology Stack](https://github.com/cepdnaclk/e19-co225-school-attendance-management-system/wiki/Technology-Stack-&-Task-Partition)
+1. [Implementation](https://github.com/cepdnaclk/e19-co225-school-attendance-management-system/wiki/Implementation)
+1. [Extendibility & Scalability](https://github.com/cepdnaclk/e19-co225-school-attendance-management-system/wiki/Extendibility-&-Scalability)
 
 ### Why do we need it?
 
