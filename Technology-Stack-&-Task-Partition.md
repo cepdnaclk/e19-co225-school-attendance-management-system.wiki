@@ -1,3 +1,5 @@
+## Technology Stack
+
 These are the set of technologies that will be used to develop and deploy the school attendance system.
 
 * UI - React
