@@ -1,4 +1,4 @@
-The extendability features of our web application are listed below.
+### The extendability features of our web application are listed below.
 
 * Multi-language and Regional Support
 
@@ -16,7 +16,7 @@ To streamline administrative processes, our application offers an annual attenda
 
 We believe in providing a seamless user experience for all parties involved. Our application includes user manuals tailored explicitly to parents and teachers to ensure clarity and ease of use. These manuals serve as comprehensive guides, offering step-by-step instructions, feature explanations, and tips to help users navigate the application's functionalities effectively. With user manuals readily available, parents and teachers can make the most out of the application's features, enhancing their engagement and involvement in the educational process.
 
-For the Scalability feature, we think to use these things. 
+### For the Scalability feature, we think to use these things. 
 
 * Distributed Caching for Improved Performance
 
