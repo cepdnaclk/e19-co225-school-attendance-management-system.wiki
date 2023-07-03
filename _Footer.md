@@ -1,2 +1,1 @@
-School Attendance Management System
-All right reserved © 2023
+School Attendance Management System | All right reserved © 2023
