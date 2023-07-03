@@ -5,7 +5,7 @@
   - [Dashboard](Parent-Dashboard#dashboard-section)
   - [Profile](Parent-Dashboard#profile-section)
   - [Notifications](Parent-Dashboard#notifications-section)
-- [Admin Dashboard](Admin-Dashboard)
+- [Solution Architecture](Solution-Architecture)
   - [Dashboard](Admin-Dashboard#dashboard-section)
   - [Add Student](Admin-Dashboard#add-student-section)
   - [Remove Student](Admin-Dashboard#remove-student-section)
