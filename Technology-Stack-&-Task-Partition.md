@@ -12,6 +12,8 @@ These are the set of technologies that will be used to develop and deploy the sc
 
 ## Task partition
 
+Both groups are contributing to developing the backend and frontend.
+
 ### GROUP 17
 
 TEACHER
