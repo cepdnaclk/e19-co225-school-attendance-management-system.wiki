@@ -1,7 +1,7 @@
 <!-- _Sidebar.md -->
 
 - [Home](Home)
-- [Parent Dashboard](Parent-Dashboard)
+- [Application Content](Application-Content)
   - [Dashboard](Parent-Dashboard#dashboard-section)
   - [Profile](Parent-Dashboard#profile-section)
   - [Notifications](Parent-Dashboard#notifications-section)
