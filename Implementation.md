@@ -10,7 +10,7 @@ To ensure the security of our system, the email and password provided during sig
 
 On this page, our aim is to make the login and signup process seamless and user-friendly, allowing parents and admins to swiftly gain access to our application while maintaining the highest level of security.
 
-![Login/ SignUp Page](https://i.postimg.cc/NMPPrLVR/Screenshot-2023-07-03-180238.png)
+<a href='https://postimg.cc/7G0NFPqL' target='_blank'><img src='https://i.postimg.cc/NMPPrLVR/Screenshot-2023-07-03-180238.png' border='0' alt='Login/ SignUp Page'/></a>
 
 ### Page Title: Parent Dashboard
 
