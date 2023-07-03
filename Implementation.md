@@ -31,17 +31,22 @@ Stay informed about your child's attendance with the Notifications section. Here
 
 Welcome to the Admin Dashboard, your centralized platform for managing and overseeing various administrative tasks within the school system. This page provides a comprehensive range of features, including the Dashboard, Add Student, Remove Student, Create Class, and Registration sections, empowering you to efficiently handle administrative responsibilities.
 
-Dashboard Section:
+* Dashboard Section
+
 In the Dashboard section, you gain an overview of essential statistics for the school system. You can view the total number of registered students, teachers, and parents. Additionally, the dashboard displays the total number of students marked as present or absent corresponding to the date, providing a quick snapshot of attendance trends within the school.
 
-Add Student Section:
+* Add Student Section
+
 The Add Student section enables you to register new students into the system. You can enter the student's details, and the corresponding details of their mother, father, or guardian. By completing the registration process, the student's information is securely stored in the database, ensuring accurate records for future reference.
 
-Remove Student Section:
+* Remove Student Section
+
 In the Remove Student section, you can conveniently remove students from the system. By entering the student's ID, you can access their details and, if necessary, proceed with their removal. This feature allows you to maintain an up-to-date and accurate student database.
 
-Create Class Section:
+* Create Class Section
+
 The Create Class section allows you to establish new classes within the school system. By providing a class name and selecting a teacher based on their email, you can assign teachers to specific classes. As you select a teacher, relevant details about their qualifications and experience are displayed, aiding you in making informed decisions during the class creation process.
 
-Registration Section:
+* Registration Section
+
 The Registration section provides visibility into temporarily assigned students to classes, as determined by the respective teachers. Here, you can review the assigned students and, if satisfied with the allocations, add them permanently to the database. This section streamlines the process of managing student registration and class assignments, ensuring seamless integration of students into the system.
