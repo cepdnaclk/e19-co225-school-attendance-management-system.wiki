@@ -1,0 +1,18 @@
+<!-- _Sidebar.md -->
+
+- [Home](Home)
+- [Parent Dashboard](Parent-Dashboard)
+  - [Dashboard](Parent-Dashboard#dashboard-section)
+  - [Profile](Parent-Dashboard#profile-section)
+  - [Notifications](Parent-Dashboard#notifications-section)
+- [Admin Dashboard](Admin-Dashboard)
+  - [Dashboard](Admin-Dashboard#dashboard-section)
+  - [Add Student](Admin-Dashboard#add-student-section)
+  - [Remove Student](Admin-Dashboard#remove-student-section)
+  - [Create Class](Admin-Dashboard#create-class-section)
+  - [Registration](Admin-Dashboard#registration-section)
+- [User Manual](User-Manual)
+  - [Parent User Manual](User-Manual#parent-user-manual)
+  - [Admin User Manual](User-Manual#admin-user-manual)
+- [FAQs](FAQs)
+- [Contact Us](Contact-Us)
